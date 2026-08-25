@@ -1,0 +1,6 @@
+{
+  "name": "Tarik Ayat: Sambung Ayat Juz 20–30",
+  "description": "Game edukasi Al-Qur'an interaktif mode duel tarik tambang sambung ayat untuk murojaah dan melatih hafalan Juz 20 sampai Juz 30.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
